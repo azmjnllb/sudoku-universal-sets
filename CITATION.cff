@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this dataset when using its proofs or data."
+type: dataset
+title: "Universal sets of positions in Sudoku with rectangular boxes"
+authors:
+  - family-names: "Kanamori"
+    given-names: "Soichiro"
+version: "1.0.0"
+abstract: "A set of cells is universal if any two completed Sudoku grids that agree on it are equal. For a×b boxes with a,b ≥ 2 and N = ab, the largest size of a minimal universal set is N² − 3N + a + b. For the smallest size C1 we prove upper bounds for all rectangular boxes and an improved bound (b−1)(4b−3) for 2×b boxes with b ≥ 3. These theorems are verified in Lean 4 using only the three standard axioms. Computer searches add C1(2,3) = 18 and C1(2,4) = 39, whose lower bounds are not verified in Lean."
+repository-code: "https://github.com/azmjnllb/sudoku-universal-sets"
+license:
+  - CC-BY-4.0
+  - MIT
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25719639"
